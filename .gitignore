@@ -403,3 +403,13 @@ FodyWeavers.xsd
 
 # pi agent runtime state (local only)
 .pi/
+
+# env-ignore-hardening 2026-11-29 (MQ)
+.env
+.env.*
+!.env.example
+*.env
+*.env.*
+!*.env.example
+.envrc
+
